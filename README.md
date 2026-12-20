@@ -1,0 +1,52 @@
+<a href="https://himanshu-portfolio-eight-flame.vercel.app">
+  <img src="assets/header.svg" width="100%" alt="Himanshu Dixit. Software engineer in Bengaluru. Java and Spring Boot backends, full-stack products, and AI tools that answer from real data.">
+</a>
+
+<p align="center">
+  <a href="https://himanshu-portfolio-eight-flame.vercel.app"><img src="https://img.shields.io/badge/Portfolio-5ca4ff?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://himanshu-portfolio-eight-flame.vercel.app/open-source"><img src="https://img.shields.io/badge/Open%20source-08090b?style=for-the-badge&logo=github&logoColor=white" alt="Open source"></a>
+  <a href="https://www.linkedin.com/in/himanshudixit2406/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:himanshudixit2406@gmail.com"><img src="https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
+
+I build the interface people touch, the services underneath it, and the tests that keep it honest. Lately I've been fixing real bugs in large open source projects, with tests, and taking them through review.
+
+## Open source
+
+| Project | What I changed | Status |
+| :-- | :-- | :-- |
+| **[Quarkus](https://github.com/quarkusio/quarkus)** <br> ![Quarkus stars](https://img.shields.io/github/stars/quarkusio/quarkus?style=flat-square&label=stars&color=4695eb) | [Fixed a build crash in class indexing](https://github.com/quarkusio/quarkus/pull/59429) when a jar ships a text file ending in `.class` | ![PR 59429](https://img.shields.io/github/pulls/detail/state/quarkusio/quarkus/59429?style=flat-square&label=%2359429) |
+| **[PyTorch Lightning](https://github.com/Lightning-AI/pytorch-lightning)** <br> ![Lightning stars](https://img.shields.io/github/stars/Lightning-AI/pytorch-lightning?style=flat-square&label=stars&color=792ee5) | [Let `LightningCLI` link subcommand arguments such as `ckpt_path`](https://github.com/Lightning-AI/pytorch-lightning/pull/22375) | ![PR 22375](https://img.shields.io/github/pulls/detail/state/Lightning-AI/pytorch-lightning/22375?style=flat-square&label=%2322375) |
+| **[Quarkus](https://github.com/quarkusio/quarkus)** <br> ![Quarkus stars](https://img.shields.io/github/stars/quarkusio/quarkus?style=flat-square&label=stars&color=4695eb) | [Added `--key-algorithm` to the Let's Encrypt CLI](https://github.com/quarkusio/quarkus/pull/59456): RSA 2048 to 4096, or EC 256 and 384 | ![PR 59456](https://img.shields.io/github/pulls/detail/state/quarkusio/quarkus/59456?style=flat-square&label=%2359456) |
+| **[Python Optimal Transport](https://github.com/PythonOT/POT)** <br> ![POT stars](https://img.shields.io/github/stars/PythonOT/POT?style=flat-square&label=stars&color=f5b942) | [Made `ot.solve` run the unbalanced solver you ask for](https://github.com/PythonOT/POT/pull/957), plus a new log-domain Sinkhorn | ![PR 957](https://img.shields.io/github/pulls/detail/state/PythonOT/POT/957?style=flat-square&label=%23957) |
+
+## Experience
+
+**Product Solution Engineer, Cleartrip** (via Teamlease) · hotel and flight booking
+
+- Served clustered prices on the hotel search map in under a second, with Elasticsearch geospatial queries and H3 hexagons.
+- Kept displayed prices fresh at peak with a Redis cache invalidated from Kafka events.
+- Automated regression suites across hotel and air booking, for 30% fewer production tickets.
+
+## Featured work
+
+<p align="center">
+  <a href="https://github.com/himanshudixit2002/compliancewatch"><img src="assets/projects/compliancewatch.svg" width="49%" alt="ComplianceWatch: works out which GST rule changes apply to one business, with WhatsApp reminders in Hindi or English."></a>
+  <a href="https://smartshelfkart.com"><img src="assets/projects/smartshelfkart.svg" width="49%" alt="SmartShelfKart: a multi-tenant inventory platform with an assistant that answers from the ledger."></a>
+  <a href="https://www.elepeia.com"><img src="assets/projects/elepeia.svg" width="49%" alt="Elepeia: the production storefront and admin console for a luxury menswear label."></a>
+  <a href="https://cueandcoffee.com"><img src="assets/projects/cue-and-coffee.svg" width="49%" alt="Cue and Coffee: point of sale and back office for a snooker club and café."></a>
+  <a href="https://github.com/himanshudixit2002/self-healing-distributed-cache"><img src="assets/projects/self-healing-cache.svg" width="49%" alt="Self-Healing Cache: a distributed in-memory cache in Go that repairs itself after node failures."></a>
+  <a href="https://github.com/himanshudixit2002/kv_store"><img src="assets/projects/kvstore.svg" width="49%" alt="KVStore: a Redis-style key-value store written from scratch in C++20."></a>
+</p>
+
+<p align="center">
+  More: <a href="https://github.com/himanshudixit2002/ai-api-gateway">Anomaly Gateway</a> · <a href="https://github.com/himanshudixit2002/fraud-ring-engine">Fraud Ring Engine</a> · <a href="https://github.com/himanshudixit2002/ScopeForge">ScopeForge</a> · <a href="https://github.com/himanshudixit2002/url-shortener">URL Shortener</a> · <a href="https://himanshu-portfolio-eight-flame.vercel.app/work">all 14 with case studies</a>
+</p>
+
+## Tech stack
+
+<img src="assets/stack.svg" width="100%" alt="Java, Spring Boot, Kafka, Redis, PostgreSQL, Elasticsearch, TypeScript, React, Next.js, Tailwind, Flutter, Firebase, Python, FastAPI, LangGraph, PyTorch, Flink, Go, C++, Swift, Docker, GitHub Actions, Google Cloud">
+
+<p align="center">
+  B.Tech in Computer Science, specialising in Data Science, VIT · AWS Certified Cloud Practitioner · Google Cloud Digital Leader · 600+ DSA problems solved
+</p>

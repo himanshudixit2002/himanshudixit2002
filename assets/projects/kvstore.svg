@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="250" viewBox="0 0 490 250" role="img" aria-label="KVStore: A Redis-style key-value store written from scratch: a sharded LRU cache, a write-ahead log and a thread-pooled TCP server.">
+  <title>KVStore</title>
+  <style>text{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}.m{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace}</style>
+  <defs><radialGradient id="g" cx="1" cy="0" r="0.9"><stop offset="0" stop-color="#fbbf24" stop-opacity=".22"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/></radialGradient></defs>
+  <rect x=".5" y=".5" width="489" height="249" rx="18" fill="#08090b" stroke="#ffffff" stroke-opacity=".1"/>
+  <rect x="1" y="1" width="488" height="248" rx="17.5" fill="url(#g)"/>
+  <circle cx="35" cy="42" r="7" fill="#fbbf24"/>
+  <text x="52" y="50" font-size="23" font-weight="700" fill="#f5f5f7">KVStore</text>
+  <g transform="translate(363 26)">
+    <rect width="101" height="26" rx="13" fill="#fbbf24" fill-opacity=".14" stroke="#fbbf24" stroke-opacity=".45"/>
+    <text x="50.5" y="17.5" font-size="12.5" font-weight="600" text-anchor="middle" fill="#fbbf24">Open source</text>
+  </g>
+  <text x="28" y="82" font-size="15.5" font-weight="600" fill="#fbbf24">A closer look at what makes fast possible.</text>
+  <text x="28" y="110" font-size="14.5" fill="#a1a1a6">A Redis-style key-value store written from scratch: a</text>
+  <text x="28" y="131" font-size="14.5" fill="#a1a1a6">sharded LRU cache, a write-ahead log and a thread-pooled</text>
+  <text x="28" y="152" font-size="14.5" fill="#a1a1a6">TCP server.</text>
+  <line x1="28" y1="188" x2="462" y2="188" stroke="#ffffff" stroke-opacity=".1"/>
+  <text x="28" y="222" font-size="13.5" fill="#a1a1a6"><tspan font-size="22" font-weight="700" fill="#f5f5f7">16</tspan><tspan dx="10">lock-striped LRU shards</tspan></text>
+  <text class="m" x="462" y="221" font-size="11.5" text-anchor="end" fill="#86868b">C++20 · POSIX sockets · std::thread</text>
+</svg>

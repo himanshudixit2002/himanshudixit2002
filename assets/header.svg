@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-label="Himanshu Dixit, software engineer in Bengaluru. Engineered to feel effortless.">
+  <title>Himanshu Dixit, software engineer</title>
+  <style>
+    text{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
+    .up{animation:up .7s cubic-bezier(.2,.7,.2,1) backwards}
+    .glow{animation:glow 7s ease-in-out infinite alternate}
+    @keyframes up{from{opacity:0;transform:translateY(14px)}}
+    @keyframes glow{from{opacity:.55}to{opacity:1}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <defs>
+    <radialGradient id="g1" cx="0.82" cy="0.05" r="0.75">
+      <stop offset="0" stop-color="#5ca4ff" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#5ca4ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="0.05" cy="1" r="0.6">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.1" fill="#ffffff" fill-opacity=".07"/>
+    </pattern>
+    <clipPath id="c"><rect width="1000" height="320" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1000" height="320" fill="#08090b"/>
+    <rect width="1000" height="320" fill="url(#dots)"/>
+    <rect class="glow" width="1000" height="320" fill="url(#g1)"/>
+    <rect width="1000" height="320" fill="url(#g2)"/>
+    <line x1="650" y1="70" x2="650" y2="276" stroke="#ffffff" stroke-opacity=".12"/>
+  </g>
+  <rect x=".5" y=".5" width="999" height="319" rx="21.5" fill="none" stroke="#ffffff" stroke-opacity=".1"/>
+  <g class="up" style="animation-delay:.05s">
+    <circle cx="58" cy="78" r="5" fill="#34d399"/>
+    <text x="72" y="83" font-size="15" fill="#a1a1a6">Software engineer  ·  Bengaluru, India  ·  open to full-time roles</text>
+  </g>
+  <text class="up" style="animation-delay:.15s" x="52" y="150" font-size="60" font-weight="800" letter-spacing="-1.5" fill="#f5f5f7">Himanshu Dixit</text>
+  <g class="up" style="animation-delay:.3s">
+    <text x="54" y="198" font-size="28" font-weight="600" fill="#5ca4ff">Engineered to feel effortless.</text>
+  </g>
+  <g class="up" style="animation-delay:.4s">
+    <text x="54" y="246" font-size="17" fill="#a1a1a6">Java and Spring Boot backends, full-stack products,</text>
+    <text x="54" y="272" font-size="17" fill="#a1a1a6">and AI tools that answer from real data.</text>
+  </g>
+  <g class="up" style="animation-delay:0.45s" transform="translate(690 74)">
+    <text x="0" y="30" font-size="36" font-weight="700" fill="#f5f5f7">50k+</text>
+    <text x="0" y="54" font-size="14.5" fill="#a1a1a6">GitHub stars on projects I contribute to</text>
+  </g>
+  <g class="up" style="animation-delay:0.6s" transform="translate(690 146)">
+    <text x="0" y="30" font-size="36" font-weight="700" fill="#f5f5f7">4</text>
+    <text x="0" y="54" font-size="14.5" fill="#a1a1a6">open source PRs, 1 merged into Quarkus</text>
+  </g>
+  <g class="up" style="animation-delay:0.75s" transform="translate(690 218)">
+    <text x="0" y="30" font-size="36" font-weight="700" fill="#f5f5f7">14</text>
+    <text x="0" y="54" font-size="14.5" fill="#a1a1a6">products and systems shipped</text>
+  </g>
+</svg>
