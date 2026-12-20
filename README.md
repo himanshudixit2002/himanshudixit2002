@@ -31,12 +31,12 @@ I build the interface people touch, the services underneath it, and the tests th
 ## Featured work
 
 <p align="center">
-  <a href="https://github.com/himanshudixit2002/compliancewatch"><img src="assets/projects/compliancewatch.svg" width="49%" alt="ComplianceWatch: works out which GST rule changes apply to one business, with WhatsApp reminders in Hindi or English."></a>
-  <a href="https://smartshelfkart.com"><img src="assets/projects/smartshelfkart.svg" width="49%" alt="SmartShelfKart: a multi-tenant inventory platform with an assistant that answers from the ledger."></a>
-  <a href="https://www.elepeia.com"><img src="assets/projects/elepeia.svg" width="49%" alt="Elepeia: the production storefront and admin console for a luxury menswear label."></a>
-  <a href="https://cueandcoffee.com"><img src="assets/projects/cue-and-coffee.svg" width="49%" alt="Cue and Coffee: point of sale and back office for a snooker club and café."></a>
-  <a href="https://github.com/himanshudixit2002/self-healing-distributed-cache"><img src="assets/projects/self-healing-cache.svg" width="49%" alt="Self-Healing Cache: a distributed in-memory cache in Go that repairs itself after node failures."></a>
-  <a href="https://github.com/himanshudixit2002/kv_store"><img src="assets/projects/kvstore.svg" width="49%" alt="KVStore: a Redis-style key-value store written from scratch in C++20."></a>
+  <a href="https://github.com/himanshudixit2002/compliancewatch"><img src="assets/projects/compliancewatch.svg?v=2" width="49%" alt="ComplianceWatch: works out which GST rule changes apply to one business, with WhatsApp reminders in Hindi or English."></a>
+  <a href="https://smartshelfkart.com"><img src="assets/projects/smartshelfkart.svg?v=2" width="49%" alt="SmartShelfKart: a multi-tenant inventory platform with an assistant that answers from the ledger."></a>
+  <a href="https://www.elepeia.com"><img src="assets/projects/elepeia.svg?v=2" width="49%" alt="Elepeia: the production storefront and admin console for a luxury menswear label."></a>
+  <a href="https://cueandcoffee.com"><img src="assets/projects/cue-and-coffee.svg?v=2" width="49%" alt="Cue and Coffee: point of sale and back office for a snooker club and café."></a>
+  <a href="https://github.com/himanshudixit2002/self-healing-distributed-cache"><img src="assets/projects/self-healing-cache.svg?v=2" width="49%" alt="Self-Healing Cache: a distributed in-memory cache in Go that repairs itself after node failures."></a>
+  <a href="https://github.com/himanshudixit2002/kv_store"><img src="assets/projects/kvstore.svg?v=2" width="49%" alt="KVStore: a Redis-style key-value store written from scratch in C++20."></a>
 </p>
 
 <p align="center">
