@@ -9,7 +9,13 @@
   <a href="mailto:himanshudixit2406@gmail.com"><img src="https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-I build the interface people touch, the services underneath it, and the tests that keep it honest. Lately I've been fixing real bugs in large open source projects, with tests, and taking them through review.
+I fix bugs in large open source projects. My fixes are merged into **Netty** and **Quarkus**, and more are in review at Istio, gRPC Java, Flutter and PyTorch Lightning, each with tests.
+
+I also build whole products: the interface people touch, the services underneath it, and the tests that keep it honest.
+
+<p align="center">
+  <a href="https://github.com/search?q=author%3Ahimanshudixit2002+is%3Apr+-user%3Ahimanshudixit2002&amp;type=pullrequests"><img src="https://img.shields.io/badge/See%20all%20my%20open%20source%20PRs-8957e5?style=for-the-badge&logo=github&logoColor=white" alt="See all my open source pull requests on GitHub"></a>
+</p>
 
 ## Open source
 
@@ -17,6 +23,7 @@ I build the interface people touch, the services underneath it, and the tests th
 | :-- | :-- | :-- |
 | **[Netty](https://github.com/netty/netty)** <br> ![Netty stars](https://img.shields.io/github/stars/netty/netty?style=flat-square&label=stars&color=506070) | [Let `GlobalEventExecutor` recover](https://github.com/netty/netty/pull/18986) after its thread fails to start, so queued tasks run instead of waiting forever | ![PR 18986](https://img.shields.io/github/pulls/detail/state/netty/netty/18986?style=flat-square&label=%2318986) |
 | **[Quarkus](https://github.com/quarkusio/quarkus)** <br> ![Quarkus stars](https://img.shields.io/github/stars/quarkusio/quarkus?style=flat-square&label=stars&color=4695eb) | [Fixed a build crash in class indexing](https://github.com/quarkusio/quarkus/pull/59429) when a jar ships a text file ending in `.class` | ![PR 59429](https://img.shields.io/github/pulls/detail/state/quarkusio/quarkus/59429?style=flat-square&label=%2359429) |
+| **[Istio](https://github.com/istio/istio)** <br> ![Istio stars](https://img.shields.io/github/stars/istio/istio?style=flat-square&label=stars&color=466bb0) | [Let the sidecar injector accept a named metrics port](https://github.com/istio/istio/pull/63586), so pods with `prometheus.io/port: http-metrics` are no longer rejected | ![PR 63586](https://img.shields.io/github/pulls/detail/state/istio/istio/63586?style=flat-square&label=%2363586) |
 | **[gRPC Java](https://github.com/grpc/grpc-java)** <br> ![gRPC Java stars](https://img.shields.io/github/stars/grpc/grpc-java?style=flat-square&label=stars&color=379c9c) | [Fixed a call that could hang](https://github.com/grpc/grpc-java/pull/13257) when config selection fails and an interceptor uses the call inside `onClose()` | ![PR 13257](https://img.shields.io/github/pulls/detail/state/grpc/grpc-java/13257?style=flat-square&label=%2313257) |
 | **[Quarkus](https://github.com/quarkusio/quarkus)** <br> ![Quarkus stars](https://img.shields.io/github/stars/quarkusio/quarkus?style=flat-square&label=stars&color=4695eb) | [Stopped logging client disconnects as errors](https://github.com/quarkusio/quarkus/pull/59573) when Jackson writes the response | ![PR 59573](https://img.shields.io/github/pulls/detail/state/quarkusio/quarkus/59573?style=flat-square&label=%2359573) |
 | **[Quarkus](https://github.com/quarkusio/quarkus)** <br> ![Quarkus stars](https://img.shields.io/github/stars/quarkusio/quarkus?style=flat-square&label=stars&color=4695eb) | [Fixed a race in the REST Client](https://github.com/quarkusio/quarkus/pull/59557) that crashed reading a response as its request context closed | ![PR 59557](https://img.shields.io/github/pulls/detail/state/quarkusio/quarkus/59557?style=flat-square&label=%2359557) |
