@@ -1,5 +1,5 @@
 <a href="https://himanshu-portfolio-eight-flame.vercel.app">
-  <img src="assets/header.svg" width="100%" alt="Himanshu Dixit. Software engineer in Bengaluru. Java and Spring Boot backends, full-stack products, and AI tools that answer from real data. 3 pull requests merged into Istio, Netty and Quarkus, 12 in review. 89k+ GitHub stars, only from those 3 projects. 14 products and systems shipped.">
+  <img src="assets/header.svg" width="100%" alt="Himanshu Dixit. Software engineer in Bengaluru. Java and Spring Boot backends, full-stack products, and AI tools that answer from real data. 3 pull requests merged into Istio, Netty and Quarkus, 13 in review. 89k+ GitHub stars, only from those 3 projects. 14 products and systems shipped.">
 </a>
 
 <p align="center">
@@ -21,7 +21,7 @@ I also build whole products: the interface people touch, the services underneath
 
 <!-- How stars are counted, here and in assets/header.svg: only projects that merged a pull request, each project once, rounded down. Pull requests in review add nothing and show no stars. Same rule and numbers as the portfolio (src/content/open-source.ts): change both together. -->
 
-**3 pull requests merged, 12 more in review.** The 89k+ stars in the banner come only from the 3 projects that merged them, each counted once.
+**3 pull requests merged, 13 more in review.** The 89k+ stars in the banner come only from the 3 projects that merged them, each counted once.
 
 ### Merged
 
@@ -35,6 +35,7 @@ I also build whole products: the interface people touch, the services underneath
 
 | Project | What I changed | Status |
 | :-- | :-- | :-- |
+| **[Home Assistant](https://github.com/home-assistant/core)** | [Fixed sliders that got stuck after a unit change](https://github.com/home-assistant/core/pull/200774) by converting a number's step along with its unit | ![PR 200774](https://img.shields.io/github/pulls/detail/state/home-assistant/core/200774?style=flat-square&label=%23200774) |
 | **[TiDB](https://github.com/pingcap/tidb)** | [Fixed silent data loss in Parquet imports](https://github.com/pingcap/tidb/pull/75655), where every row after an empty row group was dropped | ![PR 75655](https://img.shields.io/github/pulls/detail/state/pingcap/tidb/75655?style=flat-square&label=%2375655) |
 | **[Storybook](https://github.com/storybookjs/storybook)** | [Made the story index read shared settings](https://github.com/storybookjs/storybook/pull/38522), so titles and tags from a shared object are no longer ignored | ![PR 38522](https://img.shields.io/github/pulls/detail/state/storybookjs/storybook/38522?style=flat-square&label=%2338522) |
 | **[Home Assistant](https://github.com/home-assistant/core)** | [Stopped backups from breaking history](https://github.com/home-assistant/core/pull/199940) by writing the archive in a separate process, so SQLite keeps its locks | ![PR 199940](https://img.shields.io/github/pulls/detail/state/home-assistant/core/199940?style=flat-square&label=%23199940) |
